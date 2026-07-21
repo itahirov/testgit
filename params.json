@@ -181,7 +181,6 @@
     }
   },
   "name": "testgit",
-  "projectStatus": "Sandbox",
   "metrics": {
     "probes": [],
     "engineConfig": {
@@ -245,7 +244,9 @@
     },
     "lastModifiedOn": 1784661156265
   },
-  "tags": [],
+  "tags": [
+    "duplicated"
+  ],
   "customFields": {},
   "checklists": {
     "checklists": [
