@@ -180,7 +180,7 @@
       "customPromptMode": "APPEND_TO_GLOBAL"
     }
   },
-  "name": "testgit (test_pr) (test_dev)",
+  "name": "testgit (test_xiyar)",
   "metrics": {
     "probes": [],
     "engineConfig": {
@@ -236,7 +236,7 @@
       "checks": []
     }
   },
-  "shortDesc": "The project *testgit*  was created by Administrator on Jul 21st 2026\nThe project *TESTGIT_TEST_PR_3* was copied from *TESTGIT_TEST_PR2* on *test_pr* branch by Administrator on Jul 21st 2026\nThe project *TESTGIT_TEST_PR_TEST_DEV* was copied from *TESTGIT_TEST_PR_3* on *test_pr* branch by Administrator on Jul 21st 2026",
+  "shortDesc": "The project *testgit*  was created by Administrator on Jul 21st 2026\nThe project *TESTGIT_TEST_PR_3* was copied from *TESTGIT_TEST_PR2* on *test_pr* branch by Administrator on Jul 21st 2026\nThe project *TESTGIT_TEST_PR_TEST_DEV* was copied from *TESTGIT_TEST_PR_3* on *test_pr* branch by Administrator on Jul 21st 2026\nThe project *TESTGIT_TEST_XIYAR* was copied from *TESTGIT_TEST_PR_TEST_DEV* on *test_pr* branch by Administrator on Jul 21st 2026",
   "creationTag": {
     "versionNumber": 0,
     "lastModifiedBy": {
